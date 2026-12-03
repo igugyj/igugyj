@@ -9,8 +9,10 @@ _<font color="gray">Seeking between the ebb and flow of binary tides.</font>_
 </div>
 
 <!-- alive_start -->
+
 > [!NOTE]
 > Active · within 1 week
+
 <!-- alive_end -->
 
 ---
@@ -22,9 +24,35 @@ My rule: keep it simple, make it work, and don't overthink it.
 
 Got questions or just want to say hi? Feel free to drop me an email — I'd love to hear from you.
 
-*_Email: hello{robot}pg25-lsae[vivo]eu[50]org_*
+**Email: hello{robot}pg25-lsae[vivo]eu[50]org**
 
-> *べ、別にサボりたいから自動化フローを山ほど作ったわけじゃないんだからね！勘違いしないでよ！*
+> _べ、別にサボりたいから自動化フローを山ほど作ったわけじゃないんだからね！勘違いしないでよ！_
+
+---
+
+<div align="center">
+<picture>
+  <img src="https://pixel-profile.vercel.app/api/github-stats?username=igugyj&theme=monica&pixelate_avatar=true" alt="info" />
+  <!-- https://github.com/LuciNyan/pixel-profile  -->
+</picture>
+<hr>
+  <table width="100%" align="center">
+    <tr>
+      <td>
+      <picture>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=igugyj&theme=github&animation=stagger&exclude=html%2Ccss" width="100%" height="auto" alt="repos per language" />
+        </picture>
+      </td>
+      <td>
+      <picture>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=igugyj&theme=github&animation=stagger&exclude=html%2Ccss" width="100%" height="auto" alt="most commit language" />
+        </picture>
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
 
 ## Skills & Tools
 
@@ -41,13 +69,15 @@ Got questions or just want to say hi? Feel free to drop me an email — I'd love
 
 ### Frameworks
 
-[![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)](https://qt.io) * 
+[![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)](https://qt.io)
 [![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)](https://reactjs.org)
 [![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)](https://flask.palletsprojects.com)
 [![Vue](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)](https://vuejs.org)
 
 <details>
-<summary><b>Preferred Tools</b></summary>
+<summary><b>MORE</b></summary>
+
+### Preferred Tools
 
 [![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=vscode&logoColor=white)](https://code.visualstudio.com)
 [![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=flat-square)](https://opencode.ai)
@@ -55,10 +85,7 @@ Got questions or just want to say hi? Feel free to drop me an email — I'd love
 [![GIMP](https://img.shields.io/badge/GIMP-5C5543?style=flat-square&logo=gimp&logoColor=white)](https://gimp.org)
 [![Kdenlive](https://img.shields.io/badge/Kdenlive-108C8C?style=flat-square&logo=kdenlive&logoColor=white)](https://kdenlive.org)
 
-</details>
-
-<details>
-<summary><b>Infrequent Skills</b></summary>
+### Infrequent Skills
 
 [![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)](https://fortran-lang.org)
 [![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)](https://r-project.org)
@@ -68,10 +95,7 @@ Got questions or just want to say hi? Feel free to drop me an email — I'd love
 [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org)
 [![AutoHotkey](https://img.shields.io/badge/AutoHotkey-334455?style=flat-square&logo=autohotkey&logoColor=white)](https://autohotkey.com)
 
-</details>
-
-<details>
-<summary><b>Other Tools</b></summary>
+### Other Tools
 
 [![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)](https://jetbrains.com/pycharm)
 [![CLion](https://img.shields.io/badge/CLion-000000?style=flat-square&logo=clion&logoColor=white)](https://jetbrains.com/clion)
@@ -88,21 +112,3 @@ Got questions or just want to say hi? Feel free to drop me an email — I'd love
 [![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white)](https://qgis.org)
 
 </details>
-
----
-
-<div align="center">
-<picture>
-  <img src="https://pixel-profile.vercel.app/api/github-stats?username=igugyj&theme=monica&pixelate_avatar=false" alt="info" />
-  <!-- https://github.com/LuciNyan/pixel-profile  -->
-</picture>
-</div>
-
----
-
-<div align="center">
-<picture>
-  <img src="https://count.getloli.com/@igugyj?name=igugyj&theme=booru-lewd&padding=7&offset=0&align=center&scale=0.7&pixelated=1&darkmode=auto" alt="Moe-Counter" />
-  <!-- https://github.com/journey-ad/Moe-Counter  -->
-</picture>
-</div>
