@@ -31,11 +31,6 @@ Got questions or just want to say hi? Feel free to drop me an email — I'd love
 ---
 
 <div align="center">
-<picture>
-  <img src="https://pixel-profile.vercel.app/api/github-stats?username=igugyj&theme=monica&pixelate_avatar=true" alt="info" />
-  <!-- https://github.com/LuciNyan/pixel-profile  -->
-</picture>
-<hr>
   <table width="100%" align="center">
     <tr>
       <td>
@@ -46,6 +41,21 @@ Got questions or just want to say hi? Feel free to drop me an email — I'd love
       <td>
       <picture>
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=igugyj&theme=github&animation=stagger&exclude=html%2Ccss" width="100%" height="auto" alt="most commit language" />
+        </picture>
+      </td>
+    </tr>
+  </table>
+  <hr>
+  <table width="100%" align="center">
+    <tr>
+      <td>
+      <picture>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=igugyj&theme=github&animation=stagger" width="100%" height="auto" alt="stats" />
+        </picture>
+      </td>
+      <td>
+      <picture>
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=igugyj&theme=github&animation=stagger&timeZone=Asia%2FShanghai" width="100%" height="auto" alt="productive time" />
         </picture>
       </td>
     </tr>
