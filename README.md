@@ -38,11 +38,6 @@ _Email: hello{robot}pg25-lsae[vivo]eu[50]org_
       </td>
       <td>
       <picture>
-        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=igugyj&theme=github&animation=stagger&timeZone=Asia%2FShanghai" width="100%" height="auto" alt="productive time" />
-        </picture>
-      </td>
-      <td>
-      <picture>
         <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=igugyj&theme=github&animation=stagger&exclude=html%2Ccss" width="100%" height="auto" alt="repos per language" />
         </picture>
       </td>
